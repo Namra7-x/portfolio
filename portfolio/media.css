@@ -14,6 +14,10 @@
 }
 
 
+@media (max-width:798px){
+     .typewriter__cursor { display: none !important; }
+}
+
 @media (max-width: 525px) {
     .hero{
         padding: 1rem 2rem;
@@ -21,6 +25,7 @@
     .aboutme{
     max-width: 85%;
     margin: auto;
+    margin-top: 3rem;
     }
 
 }
