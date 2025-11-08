@@ -1,0 +1,47 @@
+
+
+@media (max-width:1050px) {
+    
+    .education .cards{
+    max-width: 90%;
+    margin: auto;
+    }
+
+    .projects .cards{
+    max-width: 90%;
+    margin: auto;
+    }
+}
+
+
+@media (max-width: 525px) {
+    .hero{
+        padding: 1rem 2rem;
+    }
+    .aboutme{
+    max-width: 85%;
+    margin: auto;
+    }
+
+}
+@media (max-width:460px) {
+    
+    .intro h1{
+    font-size: 3.2rem;
+
+}
+    .aboutme .paragraph{
+    line-height: 2.2em;
+}
+.aboutme .paragraph p{
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+}
+
+@media (max-width:357px){
+        .intro h1{
+    font-size: 2.2rem;
+
+}
+}
